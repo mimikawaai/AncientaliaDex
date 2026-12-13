@@ -4,11 +4,6 @@ path = "frames"
 enabled = true
 
 [[ballsdex.packages]]
-location = "git+https://github.com/cewlgruyere/ReCol@1.0.0"
-path = "ReCollection"
-enabled = true
-
-[[ballsdex.packages]]
 location = "git+https://github.com/cewlgruyere/SpecialBonuses@v1.0.0"
 path = "SpecialBonuses"
 enabled = true
