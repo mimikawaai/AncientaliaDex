@@ -37,3 +37,9 @@ enabled = true
 location = "git+https://github.com/flaree/ballsdex-collector@v0.0.4"
 path = "collector"
 enabled = true
+
+[[ballsdex.packages]]
+location = "git+https://github.com/Ray-Hsueh/BallsDex-Broadcast-Pack.git"
+path = "broadcast"
+enabled = true
+editable = false
