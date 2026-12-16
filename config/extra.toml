@@ -43,3 +43,9 @@ location = "git+https://github.com/Ray-Hsueh/BallsDex-Broadcast-Pack.git"
 path = "broadcast"
 enabled = true
 editable = false
+
+[[ballsdex.packages]]
+location = "git+https://github.com/dormieriancitizen/bd-labelmaker.git@v1.1.0"
+path = "labelmaker_app"
+enabled = true
+
